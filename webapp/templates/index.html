@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TTNT Nhóm 2 — Localhost Python Demo (MOA & SLC)</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-brand">TTNT • Nhóm 2 – 75DCTT26</div>
+    <nav class="topbar-nav">
+      <a class="nav-link active" href="/">Trang chủ</a>
+      <a class="nav-link" href="/moa">Demo MOA</a>
+      <a class="nav-link" href="/slc">Demo SLC</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Hệ Thống Thực Nghiệm Thuật Toán Tối Ưu Hóa (Localhost Python)</h1>
+      <p>Ứng dụng web chạy cục bộ bằng <strong>Python (Flask)</strong> trên máy — toàn bộ phép tính của thuật toán <strong>Mayfly Optimization Algorithm (MOA)</strong> và <strong>Soccer League Competition Algorithm (SLC)</strong> đều thực thi trực tiếp trên backend Python, không phụ thuộc Internet.</p>
+      <div class="badges">
+        <span class="badge">Python {{ sys_info.python }}</span>
+        <span class="badge">Backend: Flask (127.0.0.1:5000)</span>
+        <span class="badge">{{ sys_info.os }} ({{ sys_info.arch }})</span>
+        <span class="badge">Offline 100%</span>
+      </div>
+    </section>
+
+    <section class="grid-2">
+      <div class="card">
+        <span class="pill-tag pill-moa">BỘ 1 • TRÍ TUỆ BẦY ĐÀN</span>
+        <h2>Mayfly Optimization Algorithm (MOA)</h2>
+        <p>Thực thi trực tiếp <code>output/run_mayfly_test.py</code> trên backend Python để so sánh <strong>MOA vs PSO vs DE</strong> trên 5 hàm chuẩn (Sphere, Rosenbrock, Rastrigin, Ackley, Griewank), vẽ đường hội tụ thang log và đối chiếu CSV 30 lượt (9.960 FE).</p>
+        <div class="btn-row">
+          <a class="btn btn-moa" href="/moa">Mở Demo MOA →</a>
+          <a class="btn btn-secondary" href="/files/TTNT_75DCTT26_Nh%C3%B3m%202_Bao_cao_Mayfly_Optimization_Algorithm_FINAL.pdf" target="_blank">Xem Báo cáo PDF</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="pill-tag pill-slc">BỘ 2 • CẢM HỨNG THỂ THAO</span>
+        <h2>Soccer League Competition (SLC)</h2>
+        <p>Thực thi trực tiếp <code>output/run_slc_test.py</code> trên backend Python để so sánh <strong>SLC vs SLC-B vs PSO vs DE</strong> trên hệ 10 phương trình phi tuyến và 5 hàm chuẩn không dịch chuyển, kèm tab đối chiếu CSV 20.000 FE từ báo cáo.</p>
+        <div class="btn-row">
+          <a class="btn btn-slc" href="/slc">Mở Demo SLC →</a>
+          <a class="btn btn-secondary" href="/files/TTNT_75DCTT26_Nh%C3%B3m%202_Bao_cao_Soccer_League_Competition_Algorithm_FINAL.pdf" target="_blank">Xem Báo cáo PDF</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Tài liệu Báo cáo & Slide kèm theo (trong thư mục <code>output/</code>)</h2>
+      <div class="file-list">
+        <div class="file-item"><span>Báo cáo MOA (PDF)</span><a href="/files/TTNT_75DCTT26_Nh%C3%B3m%202_Bao_cao_Mayfly_Optimization_Algorithm_FINAL.pdf" target="_blank">Mở PDF</a></div>
+        <div class="file-item"><span>Báo cáo SLC (PDF)</span><a href="/files/TTNT_75DCTT26_Nh%C3%B3m%202_Bao_cao_Soccer_League_Competition_Algorithm_FINAL.pdf" target="_blank">Mở PDF</a></div>
+        <div class="file-item"><span>Slide MOA (PPTX)</span><a href="/files/TTNT_75DCTT26_Nhom2_Nhap_mon_Mayfly_Optimization_Algorithm_MOA.pptx">Tải PPTX</a></div>
+        <div class="file-item"><span>Slide SLC (PPTX)</span><a href="/files/TTNT_75DCTT26_Nhom2_Nhap_mon_Soccer_League_Competition_SLC.pptx">Tải PPTX</a></div>
+        <div class="file-item"><span>Mã nguồn MOA (Python)</span><a href="/files/run_mayfly_test.py" target="_blank">Xem .py</a></div>
+        <div class="file-item"><span>Mã nguồn SLC (Python)</span><a href="/files/run_slc_test.py" target="_blank">Xem .py</a></div>
+      </div>
+    </section>
+
+    <p class="footer">Lớp 75DCTT26 – Nhóm 2 • GVHD: Đỗ Bảo Sơn • Hệ thống chạy cục bộ trên Python Flask</p>
+  </main>
+</body>
+</html>

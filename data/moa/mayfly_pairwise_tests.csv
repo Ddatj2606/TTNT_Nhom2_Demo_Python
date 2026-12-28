@@ -1,0 +1,11 @@
+Function,Comparison,MOA_Better,PSO_Better,Ties,Wilcoxon_P_Unadjusted,DE_Better
+Sphere,MOA vs PSO,30,0,0,1.86264514923e-09,
+Sphere,MOA vs DE,30,,0,1.86264514923e-09,0
+Rosenbrock,MOA vs PSO,28,2,0,6.14672899246e-08,
+Rosenbrock,MOA vs DE,26,,0,1.6838312149e-06,4
+Rastrigin,MOA vs PSO,13,17,0,0.626346288249,
+Rastrigin,MOA vs DE,30,,0,1.86264514923e-09,0
+Ackley,MOA vs PSO,16,14,0,0.0472590494901,
+Ackley,MOA vs DE,16,,0,0.0472590494901,14
+Griewank,MOA vs PSO,4,26,0,4.71249222755e-07,
+Griewank,MOA vs DE,10,,0,0.0105982609093,20
